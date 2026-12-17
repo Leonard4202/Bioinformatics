@@ -1,2 +1,3 @@
 # Bioinformatics
-A basic learning repo for my Git
+A basic learning repo for my Git learning arc.
+
